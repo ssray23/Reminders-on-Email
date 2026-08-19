@@ -1,10 +1,10 @@
 # 📋 Reminders on Email (macOS)
 
-A native Swift macOS command-line tool that automatically reads your **Apple Reminders** across all your lists (or configured lists), finds all reminders due today (including active/overdue items), and emails a **dedicated, beautifully themed HTML summary for each list** to your inbox every morning at **7:00 AM**.
+A native Swift macOS command-line tool that automatically reads your **Apple Reminders** across all your lists (or configured lists), finds all reminders due today (including active/overdue items), and emails a **dedicated, beautifully themed HTML summary for each list** to your inbox every morning at **5:30 AM**.
 
 ## What It Does
 
-Every morning at **7:00 AM**, this tool automatically:
+Every morning at **5:30 AM**, this tool automatically:
 
 1. Connects to Apple Reminders via EventKit across your lists (**Cards**, **Shop**, **Suddha**, **Recipes**, etc.)
 2. Finds all reminders due today (including active items)
@@ -18,7 +18,7 @@ If a list has no reminders due today, no email is sent for that list. If no list
 
 ```
 ┌─────────────────────┐
-│  macOS LaunchAgent   │──── Triggers daily at 7:00 AM
+│  macOS LaunchAgent   │──── Triggers daily at 5:30 AM
 └─────────┬───────────┘
           ▼
 ┌─────────────────────┐
@@ -49,7 +49,7 @@ Reminders on Email/
 ├── install.sh                             # One-command build + install script
 ├── README.md
 ├── LaunchAgent/
-│   └── com.suddharay.reminders-on-email.plist   # Daily 7 AM schedule
+│   └── com.suddharay.reminders-on-email.plist   # Daily 5:30 AM schedule
 └── Sources/RemindersOnEmail/
     ├── main.swift                         # Entry point — orchestrates the flow
     ├── Config.swift                       # Loads credentials from ~/.reminders-on-email.json
@@ -78,7 +78,7 @@ chmod +x install.sh
 This will:
 1. Build the project in release mode
 2. Install the binary to `~/.local/bin/reminders-on-email`
-3. Set up a LaunchAgent for daily 7:00 AM execution
+3. Set up a LaunchAgent for daily 5:30 AM execution
 4. Trigger the macOS Reminders permission prompt
 
 ### Manual Install

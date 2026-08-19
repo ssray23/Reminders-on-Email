@@ -10,16 +10,16 @@
         <string>__BINARY_PATH__</string>
     </array>
 
-    <!-- Run daily at 7:00 AM -->
+    <!-- Run daily at 5:30 AM -->
     <key>StartCalendarInterval</key>
     <dict>
         <key>Hour</key>
-        <integer>7</integer>
+        <integer>5</integer>
         <key>Minute</key>
-        <integer>0</integer>
+        <integer>30</integer>
     </dict>
 
-    <!-- If the Mac was asleep at 7 AM, run immediately on wake -->
+    <!-- If the Mac was asleep at 5:30 AM, run immediately on wake -->
     <key>RunAtLoad</key>
     <false/>
 

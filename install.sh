@@ -51,7 +51,7 @@ echo "📝 Log directory: $LOG_DIR"
 echo ""
 
 # ── Step 4: Install LaunchAgent ─────────────────────────────
-echo "⏰ Setting up LaunchAgent (daily at 7:00 AM)..."
+echo "⏰ Setting up LaunchAgent (daily at 5:30 AM)..."
 
 # Unload existing agent if present
 if launchctl list "$BUNDLE_ID" &>/dev/null; then
@@ -98,7 +98,7 @@ echo "════════════════════════�
 echo "  ✅ Installation Complete!"
 echo "═══════════════════════════════════════════════════"
 echo ""
-echo "  The app will run automatically every day at 7:00 AM."
+echo "  The app will run automatically every day at 5:30 AM."
 echo ""
 echo "  Useful commands:"
 echo "    Test now:       $BINARY_PATH --dry-run"
